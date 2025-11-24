@@ -75,3 +75,5 @@ WHERE Players LIKE '%Hai%';
 
 SELECT PlayerId, FullName, DOB, Position_vt, Numberplayer FROM Players		-- chọn các cầu thủ có năm sinh lớn nhất giới hạn là 2 cầu thủ
 WHERE DOB <= '1993-08-13';
+
+--hết
